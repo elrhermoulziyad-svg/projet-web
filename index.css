@@ -132,7 +132,10 @@
     margin-top: 290px;
 }
 .partners{
-    margin:150px 0 0 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 170px;
 }
 
 .features{
@@ -575,38 +578,95 @@
 @media screen and (max-width: 768px) {
     .header{
         display: flex;
-        align-items: start;
+        flex-direction: column;
+        align-items: center;
     }
     .partiedroite{
-        font-size: 10px;
-        display: block;
+        font-size: 6px;
+        display: flex;
+        justify-content: space-around;
     }
     
     .middle {
         flex-direction: column;
+        justify-content: center;
+        align-items: center;
         text-align: center;
         padding: 20px;
+        margin-right: 2px;
+    }
+
+    .sectiongauche{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 8px;
+        margin-right: 7px;
+    }
+
+    .top{
+        height: 1200px;
     }
     
-    .sectiongauche, .sectiondroite {
+    .sectiongauche {
         width: 100%;
     }
     
     .sectiondroite {
         position: relative;
         margin: 20px 0 0 0;
+        margin-right: 700px;
+        width: 10%;
     }
-    
-    .features, .schedule, .retailers {
+    .partners{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 30px;
+    }
+    .impressions{
+        width: 90%;
+        margin-left: 30px;
+    }
+    .scheduletext{
+        width: 70%;
+        margin-right: 20px;
+    }
+    .schedulepc img{
+        width: 90%;
+    }
+    .features, .schedule {
         flex-direction: column;
         gap: 40px;
     }
-    
+    .telephone{
+        width: 70%;
+    }
     .telephone, .schedulepc, .leftpart, .rightpart {
         margin: 0 auto;
         width: 90%;
     }
-    
+
+    .hashtagspace{
+        display: flex;
+        flex-direction: column;
+    }
+    .haut{
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-left: 40px;
+    }
+    .track{
+        margin-left: 40px;
+        justify-content: center;
+        align-items: center;
+    }
     .bas {
         flex-wrap: wrap;
         gap: 20px;
@@ -623,10 +683,41 @@
         height: auto;
         padding: 30px 0;
     }
-    
+
+    .retailers{
+        margin-top: 500px;
+        margin-left: 60px;
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .group37{
+        width:30%;
+    }
     .secg, .secd {
-        width: 90%;
+        width: 40%;
         margin: 20px auto;
+    }
+    .secg{
+        margin-left: -2px;
+        justify-content: center;
+        align-items: center;
+    }
+    .brand{
+        flex-direction: column;
+    }
+    .up{
+        display: block;
+        justify-content: center;
+        align-items: center;
+        margin-left: 80px;
+    }
+    .ehyap p{
+        width: 20%;
+    }
+    .bottom{
+        height: 1700px;
     }
 }
 
